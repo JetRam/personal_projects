@@ -29,4 +29,4 @@ def computer_guess(x):
     print(f"Yay! The computer guessed {guess} as correct!")
 
 
-computer_guess(20)
+computer_guess(1000)
